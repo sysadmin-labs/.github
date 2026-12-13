@@ -1,6 +1,6 @@
 # Sysadmin labs
 
-Modules for nginx, built and tested on FreeBSD and Linux.
+Modules for nginx and tools for mail, built and tested on FreeBSD and Linux.
 
 ## nginx modules
 
@@ -71,6 +71,17 @@ its README.
 nginx is what is built and tested in continuous integration today, against
 the releases the FreeBSD ports tree ships.  Angie and OpenResty are of
 interest and are not tested here yet.
+
+## Mail
+
+| Tool | What it does |
+|---|---|
+| [mailyzer](https://github.com/sysadmin-labs/mailyzer) | Reads a message and tells where it entered and whether its sender holds up: SPF, DKIM, ARC, DMARC and iprev checked against live DNS, the receiver's own results told apart from forged ones |
+
+Its checks: Python 3.9 to 3.13 and the oldest dependencies it allows, the
+install script and the single-file build on Linux, the FreeBSD packages of
+its dependencies in a FreeBSD virtual machine, CodeQL, ruff, shellcheck,
+mandoc and actionlint.
 
 ## Links
 
